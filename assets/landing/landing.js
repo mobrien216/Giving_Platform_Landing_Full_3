@@ -188,14 +188,15 @@ var POPUPS = {
     var subLabel = SUBTYPE_LABELS[REG_SUBTYPE] || '';
     var context = segLabel ? '<span class="tu-seg">' + segLabel + (subLabel ? ' \u00b7 ' + subLabel : '') + '</span>' : '';
     return '<div class="pop-pad tu">' + context + '<p class="tu-lede">One quick step and we\u2019ll tailor updates, funds and people to you.</p>'
-      + '<div class="j-two" style="margin-top:10px;">' + regField('tuName','Your name','Jamie Sullivan') + regField('tuEmail','Email','jamie@cleveland.com','email') + '</div>'
-      + '<div class="j-two" style="margin-top:8px;">' + regField('tuPhone','Phone','(216) 555-0148','tel') + regField('tuPassword','Create a password','At least 8 characters','password') + '</div>'
-      + '<p class="tu-note">Prototype: phone and password are never saved or sent.</p>'
+      + '<div class="j-two" style="margin-top:10px;">' + regField('tuName','Your name','Jamie Sullivan','text',DEMO_ANSWERS.name) + regField('tuEmail','Email','jamie@cleveland.com','email',DEMO_ANSWERS.email) + '</div>'
+      + '<div class="j-two" style="margin-top:8px;">' + regField('tuPhone','Phone','(216) 555-0148','tel',DEMO_ANSWERS.phone) + regField('tuPassword','Create a password','At least 8 characters','password',DEMO_ANSWERS.password) + '</div>'
+      + '<p class="tu-note">Demo answers are filled in so you can click straight through. Phone and password are never saved or sent.</p>'
       + '<div><span class="tu-int">Interest areas \u00b7 pick any</span>'
       + '<style>' + itagCss + '</style>'
       + '<div class="chip-row itag-row" id="tuInterests">'
       + interestGroups.map(function(g){ return g.items.map(function(x){
-          return '<button type="button" class="chip itag itag-' + g.key + '" data-area="' + g.area + '" title="' + g.area + '" aria-pressed="false" onclick="this.classList.toggle(\'sel\');this.setAttribute(\'aria-pressed\',this.classList.contains(\'sel\'))">' + x + '</button>';
+          var on = DEMO_ANSWERS.interests.indexOf(x) > -1;
+          return '<button type="button" class="chip itag itag-' + g.key + (on ? ' sel' : '') + '" data-area="' + g.area + '" title="' + g.area + '" aria-pressed="' + on + '" onclick="this.classList.toggle(\'sel\');this.setAttribute(\'aria-pressed\',this.classList.contains(\'sel\'))">' + x + '</button>';
         }).join(''); }).join('')
       + '</div>'
       + '<div class="itag-key">' + interestGroups.map(function(g){ return '<span><i style="background:' + g.color + '"></i>' + g.area + '</span>'; }).join('') + '</div></div>'
@@ -535,9 +536,13 @@ function chipPick(btn){
   btn.classList.add('sel');
 }
 
-function regField(id, label, ph, type){
-  return '<div class="f-row" style="margin:0;"><label>' + label + '</label><input type="' + (type||'text') + '" id="' + id + '" placeholder="' + ph + '"/></div>';
+function regField(id, label, ph, type, val){
+  return '<div class="f-row" style="margin:0;"><label for="' + id + '">' + label + '</label><input type="' + (type||'text') + '" id="' + id + '" placeholder="' + ph + '"' + (val ? ' value="' + val + '"' : '') + '/></div>';
 }
+/* DEMO: answers filled in so a presenter can click straight through registration.
+   Fictional values; the phone and password are never saved or sent (see submitTellUs). */
+var DEMO_ANSWERS = { name:'Jamie Sullivan', email:'jamie.sullivan@example.org', phone:'(216) 555-0148', password:'demo-pass-2026',
+                     interests:['Arts & Culture','Education','Community & Economic Development'] };
 /* "Tell us a little more" → Continue. Saves the registration for the app to
    greet the person by name, then opens the community or advisor app.
    PROTOTYPE: name/email stay in this browser's localStorage only. A real build

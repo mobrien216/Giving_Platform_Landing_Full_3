@@ -1,199 +1,1037 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8"/>
-<meta name="viewport" content="width=device-width,initial-scale=1"/>
-<meta name="theme-color" content="#164430"/>
-<meta name="description" content="A vibrant Northeast Ohio where no Clevelander is left behind."/>
-<title>Cleveland, You're the Reason | Cleveland Foundation</title>
-<link rel="preload" href="assets/fonts/paralucent-bold.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/source-sans-pro-regular.woff2" as="font" type="font/woff2" crossorigin>
-<!-- Page: the product team's stylesheet (assets/site/). Windows (register, log in, give): the
-     prototype's landing styles, fenced to the windows by scripts/build-popup-css.js. -->
-<link rel="stylesheet" href="assets/css/tcf-v3.css?v=3fa62056">
-<link rel="stylesheet" href="assets/site/application.css?v=44e847bb">
-<link rel="stylesheet" href="assets/site/site.css?v=8aff75ef">
-<link rel="stylesheet" href="assets/landing/popups.css?v=437338a0">
-<link rel="icon" href="assets/img/favicon.svg">
-</head>
-<body class="page-landing">
-<a class="skip-link" href="#main">Skip to main content</a>
-<div class="color-bar" role="presentation" aria-hidden="true"></div>
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    
+    
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="description" content="A vibrant Greater Cleveland where no Clevelander is left behind.">
+    <meta name="theme-color" content="#164430">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="application-name" content="Cleveland Foundation Giving Platform">
+    <meta name="mobile-web-app-capable" content="yes">
 
-<header class="site-header" id="siteHeader">
+    
+    
+
+      <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"What is the Cleveland Foundation?","acceptedAnswer":{"@type":"Answer","text":"The Cleveland Foundation is the world's first community foundation and one of the largest today. It was established in 1914 and is the community's trust: a collective savings account dedicated to making the lives of Greater Clevelanders better, now and for generations to come. It serves Cuyahoga, Geauga and Lake counties."}},{"@type":"Question","name":"What do I receive when I register?","acceptedAnswer":{"@type":"Answer","text":"Registering connects you with other engaged neighbors. You get local stories personalized to your interests and tools that show how your gifts make a difference. You can register as a community member, a grantee or a professional advisor."}},{"@type":"Question","name":"What is a donor advised fund?","acceptedAnswer":{"@type":"Answer","text":"A donor advised fund lets you recommend grants to the causes and organizations you care about most, with guidance from Cleveland Foundation staff. The minimum to start a fund is $10,000. You can contribute cash, publicly traded stocks or other assets, and you may receive an income tax charitable deduction for the full amount of your gift in the year you give, subject to limits. The minimum grant you can recommend is $250 per public charity."}},{"@type":"Question","name":"How do I make a gift?","acceptedAnswer":{"@type":"Answer","text":"You can make a gift online: choose Give, tell us a little about yourself, then pick one-time or recurring and an amount. Recurring gifts can repeat monthly, quarterly or annually. You pay securely through Stripe, so your card details go straight to Stripe and never touch our servers. Online gifts are limited to $9,999. For a larger gift, mail a check to Cleveland Foundation, P.O. Box #77051, Cleveland, OH 44194-0015, or contact our Philanthropy Team at (877) 554-5054."}},{"@type":"Question","name":"Will I get a receipt, and is my gift tax deductible?","acceptedAnswer":{"@type":"Answer","text":"Yes, we email you a receipt after your gift, and when you sign in you can see your giving history and tax receipts. Gifts to the Cleveland Foundation may qualify for an income tax charitable deduction, subject to the usual limits. Please check with your tax advisor."}},{"@type":"Question","name":"Can I change a recurring gift?","acceptedAnswer":{"@type":"Answer","text":"Yes. Sign in, open Settings and choose Manage payments to manage your recurring gifts on Stripe's secure page. If you need a hand, the Foundation's team can help."}}]}</script>
+
+
+    <link rel="icon" href="assets/img/favicon.svg">
+
+    <!-- Prototype: local copies of the staging stylesheet and brand fonts (site.css), then the
+         registration windows' own styles, fenced by scripts/build-popup-css.js -->
+    <link rel="stylesheet" href="assets/css/tcf-v3.css?v=3fa62056">
+
+
+    <link rel="stylesheet" href="assets/site/application.css?v=41a4ef9e">
+    <link rel="stylesheet" href="assets/site/site.css?v=8aff75ef">
+    <link rel="stylesheet" href="assets/landing/popups.css?v=437338a0">
+  <title>Cleveland, You're the Reason | Cleveland Foundation</title></head>
+
+  <body class="page-landing">
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <p id="page-status" class="visually-hidden" role="status" data-turbo-permanent="" data-controller="page-announcer" data-action="turbo:load@document-&gt;page-announcer#announce"></p>
+
+      <div class="color-bar" role="presentation" aria-hidden="true"></div>
+
+
+      <header class="site-header" data-controller="hide-on-scroll" data-hide-on-scroll-hidden-class="site-header--hidden" data-action="scroll@window-&gt;hide-on-scroll#onScroll:passive focusin-&gt;hide-on-scroll#show">
   <div class="wrap wrap--wide site-header__inner flex items-center gap-6 max-[480px]:gap-3">
     <a class="inline-flex pr-6 max-[480px]:pr-0" aria-label="Cleveland Foundation home" href="./">
       <img alt="Cleveland Foundation" class="w-37 max-[480px]:w-31" width="148" height="48" src="assets/site/img/logo.svg">
-    </a>
-    <nav class="ml-auto flex items-center gap-6 max-[480px]:gap-4" aria-label="Primary">
-      <button type="button" class="nav-link" onclick="openPopup('give')">Give Now</button>
-      <button type="button" class="btn btn--primary btn--md" onclick="openPopup('login')">Log in</button>
-    </nav>
-  </div>
-</header>
+</a>
+      <nav class="ml-auto flex items-center gap-6 max-[480px]:gap-4" aria-label="Primary">
+          <a class="nav-link" href="#give" data-proto="give">Give Now</a>
+          <a class="nav-link" href="portal/?signin=1" data-proto="login">Account</a>
+      </nav>
+</div></header>
 
-<main id="main" class="site-main">
+      
 
-<!-- ============ HERO ============ -->
-<section class="section section--lg section--dark hero v1-hero">
-  <div class="wrap wrap--wide v1-hero__inner">
-    <div class="hero__content">
-      <h1 class="hero__headline">Cleveland,<br>You're the Reason.</h1>
-      <p class="lede lede--lg">You're the reason this community foundation exists. Come with us. The next generation of Cleveland starts with neighbors like you.</p>
-      <div class="flex flex-wrap gap-3 max-[880px]:justify-center">
-        <button type="button" class="btn btn--accent btn--lg" onclick="openPopup('register')">Register</button>
-        <button type="button" class="btn btn--inverse btn--lg" onclick="openPopup('give')">Give</button>
+      <main id="main" class="site-main">
+        
+<section class="section--dark hero">
+    <figure class="media media--wide hero__film" data-controller="hero-video">
+      <video src="assets/video/campaign.mp4" autoplay="autoplay" muted="muted" loop="loop" playsinline="playsinline" preload="metadata" aria-label="Cleveland Foundation campaign film" data-hero-video-target="video" data-action="play-&gt;hero-video#sync pause-&gt;hero-video#sync volumechange-&gt;hero-video#sync"></video>
+      <div class="absolute right-3 bottom-3 z-1 flex gap-2" data-hero-video-target="controls">
+          <button type="button" class="btn btn--overlay btn--icon" data-hero-video-target="playButton" data-action="hero-video#togglePlay" aria-label="Pause video">
+          <span data-hero-video-target="pauseIcon">    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+    <path d="M8 5v14"></path><path d="M16 5v14"></path>
+</svg>
+</span>
+          <span data-hero-video-target="playIcon" hidden="">    <svg class="icon" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+    <path d="M6 4.5v15a.5.5 0 0 0 .76.43l12.5-7.5a.5.5 0 0 0 0-.86L6.76 4.07A.5.5 0 0 0 6 4.5z"></path>
+</svg>
+</span>
+</button>
       </div>
-    </div>
-  </div>
-</section>
+</figure>
+  <div class="hero__band">
+    <div class="wrap wrap--wide hero__inner">
+      <div class="hero__lead">
+        
 
-<!-- ============ 2026 GRANTS TICKER (light) ============ -->
-<section class="ticker" aria-labelledby="ticker-heading">
-  <h2 id="ticker-heading" class="visually-hidden">Grants from the Cleveland Foundation</h2>
-  <div class="ticker__callout caps"><span class="ticker__square hue-aqua" aria-hidden="true"></span>2026 grants</div>
-  <div class="ticker__viewport">
-    <div class="ticker__track flex w-max" id="v1Ticker"></div>
-  </div>
-</section>
+        <h1 class="hero__headline">Cleveland,<br>You're the Reason.</h1>
+      </div>
 
-<!-- ============ WHO ARE YOU? ============ -->
-<section class="section" aria-labelledby="who-heading">
-  <div class="wrap wrap--wide">
-    <div class="cols cols--2-3 items-center gap-8 lg:grid-cols-2 lg:gap-16">
-      <div class="text-center md:text-left">
-        <p class="eyebrow">Who are you?</p>
-        <h2 id="who-heading">Become Part of the Story by Joining the Community</h2>
-        <p class="lede">See what registering does for you.</p>
-        <div class="media mt-8 hidden rounded-lg md:block">
-          <img alt="" loading="lazy" width="900" height="600" src="assets/site/img/who.jpg">
+      <div class="hero__content">
+        <p class="lede lede--lg">Join us in building the next generation of Cleveland together. You are the reason this community foundation exists. Come with us.</p>
+
+        <div class="flex flex-wrap gap-3 max-[1099px]:justify-center">
+              <a class="btn btn--accent btn--lg" href="#register" data-proto="register">Register</a>
+
+              <a class="btn btn--inverse btn--lg" href="#give" data-proto="give">Give</a>
+
         </div>
       </div>
+    </div>
+  </div>
+</section>
 
-      <div class="mx-auto w-full max-w-xl">
-        <section class="card card--fill">
-          <header class="card__header">
-            <div class="card__top"><h3 class="card__title">Tell us which one sounds like you</h3></div>
-            <p class="card__subtitle">Pick the one that fits best. If more than one does, you can add the others when you register.</p>
-          </header>
-          <div class="card__body">
-            <form class="form" onsubmit="event.preventDefault();v1Door();">
-              <fieldset class="option-list">
-                <legend class="visually-hidden">Choose the one that sounds most like you</legend>
-                <div class="option-list__group"><label class="option-list__item" for="door_community">
-                  <input class="option-list__input" type="radio" id="door_community" name="door" value="community" checked>
-                  <span class="option-list__text"><span>Community Member</span>
-                  <span class="option-list__description">You live, work, or volunteer in Greater Cleveland and want to make a difference.</span></span>
-                </label></div>
-                <div class="option-list__group"><label class="option-list__item" for="door_nonprofit">
-                  <input class="option-list__input" type="radio" id="door_nonprofit" name="door" value="nonprofit">
-                  <span class="option-list__text"><span>Nonprofit Partner</span>
-                  <span class="option-list__description">Your nonprofit or community group serves the region, or has a fund here.</span></span>
-                </label></div>
-                <div class="option-list__group"><label class="option-list__item" for="door_advisor">
-                  <input class="option-list__input" type="radio" id="door_advisor" name="door" value="advisor">
-                  <span class="option-list__text"><span>Professional Advisor</span>
-                  <span class="option-list__description">You help clients plan their financial and charitable goals.</span></span>
-                </label></div>
-                <div class="option-list__group"><label class="option-list__item" for="door_fund">
-                  <input class="option-list__input" type="radio" id="door_fund" name="door" value="fund">
-                  <span class="option-list__text"><span>I Have a Fund Here</span>
-                  <span class="option-list__description">You hold a donor advised fund or an organizational fund.</span></span>
-                </label></div>
-              </fieldset>
-              <div class="form__actions"><button type="submit" class="btn btn--primary btn--lg">Continue</button></div>
-            </form>
-          </div>
-        </section>
+
+  <section class="ticker" aria-labelledby="ticker-heading" data-controller="ticker">
+    <h2 id="ticker-heading" class="visually-hidden">Grants from the Cleveland Foundation</h2>
+
+    <div class="ticker__callout caps">2026 grants</div>
+
+    <div class="ticker__viewport">
+      <div class="ticker__track flex w-max" data-ticker-target="track" style="--ticker-duration: 2184.267578125s;">
+          <ul class="flex flex-none" data-ticker-target="list">
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Birthing Beautiful Communities</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Hattie Larlham Foundation, Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Association of African American Cultural Gardens, Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Asian Services in Action (ASIA)</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Cuyahoga Metropolitan Housing Authority</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">NuPoint Community Development Corporation</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Cleveland Mediation Center</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">RePlay for Kids</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Kaboom Studio Orchestra</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Starting Point</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Cleveland Leadership Center</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Youth Opportunities Unlimited</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Economic and Community Development Institute (ECDI)</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Cleveland Chamber Collective</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Courage to Caregivers</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Hope Ignites Northeastern Ohio</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">BorderLight Festival</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Lake Erie Ink- A Writing Space for Youth</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Cleveland Public Library Foundation</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Empower Sports</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Diversity Center of Northeast Ohio Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">DANCECleveland</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Dancing Wheels</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Cleveland Clergy Alliance</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Greater Cleveland Urban Film Foundation</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Breadwinners Academy</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">The Literacy Cooperative</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Child and Family Advocates of Cuyahoga County</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Cleveland Cultural Gardens Federation</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">College Now Greater Cleveland Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Cleveland Institute of Music</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">SPACES</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Lake Geauga Educational Assistance Foundation</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Negro League Baseball Legends Hall of Fame</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Aerozone Alliance</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Family Pride of Northeast Ohio, Inc</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Western Reserve Historical Society</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">FrontLine Service</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Journey Center for Safety and Healing</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Greater Cleveland Neighborhood Centers Association</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">University Hospitals Health System, Inc</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Cleveland Neighborhood Progress</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Rid-All Foundation</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Oberlin College</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Cleveland Chamber Choir</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Literary Cleveland</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Little Lumpys Center for Educational Initiatives</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">MedWish MedWorks</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Cleveland Council on World Affairs</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Cleveland International Film Festival, Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Achievement Centers for Children</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">The Buckeye Flame</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">I Am Boundless</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">NewBridge</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Summer on the Cuyahoga</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Safe Families for Children Alliance</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Ideastream Public Media</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">CollectivExpress Inc</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Food Strong</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Ensemble Theatre</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Graffiti HeArt</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Pregnant with Possibilities Resource Center</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Seeds of Literacy</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Kulture Kids</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Cleveland Urban Minority Alcoholism</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Philanthropy Ohio</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Spread the Love Foundation</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Art of Me Productions</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Leadership Lake County Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Cleveland Center for Missing Abducted and Exploited Children and Adults</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Stella Maris, Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Towards Employment Incorporated</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Trust for Public Land Ohio Office</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Cleveland Votes</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Cleveland-Cuyahoga County Workforce Development Board</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">The May Dugan Center</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Open Doors Academy</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Plexus Education Foundation</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">North Coast Waterfront Development Corporation</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Neighborhood Connections</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Cleveland Metropolitan School District</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">JumpStart, Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">MAGNET</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Team NEO Foundation</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Greater Cleveland Habitat for Humanity</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Greater Ohio Policy Center Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Cleveland State University Foundation</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">MidTown Cleveland</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Collaborate Cleveland</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Ohio School Based Health Care Association, Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Cuyahoga County</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Honesty for Ohio Education</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Ohio Water Partnership</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Community Impact Foundation</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">United Way of Greater Cleveland</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Building Hope In The City</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Brite Energy Innovators</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">East 66Th Street Services Inc</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Famicos Foundation, Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Assembly for the Arts</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Ohio Voice</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Renovare Music Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Trust Drum Circles</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">The Music Settlement</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">City of Cleveland</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">CANDID</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Cleveland Rocks Past Present and Future</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Partnership For A Safer Cleveland</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">East Cleveland Public Library</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">CLB Community Impact Foundation</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Western Reserve Land Conservancy</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Cleveland Public Market Corporation</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">RollinBuckeyez Foundation</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Zygote Press, Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Near West Theatre, Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Saint Martin de Porres High School</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Friendship Circle of Cleveland, Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">B. Riley Sober House</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Cleveland Arts Prize</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Rekindle</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Cleveland Institute of Art</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Signal Ohio</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">The Meeting Place Learning Center Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Center for Arts-Inspired Learning</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Cleveland Hearing and Speech Center</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Produce Perks Midwest Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Lesbian Gay Bisexual Transgender Community Center</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Malachi House, Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Fairfax Renaissance Development Corporation</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">NAMI Greater Cleveland</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Ohio Foundation of Independent Colleges</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">West Side Catholic Center</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Environmental Health Watch, Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">United Way of Lake County, Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">The Movement Project Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Jewish Family Service Association of Cleveland</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Cuyahoga Community College Foundation</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Inlet Dance Theatre</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Beck Center for the Arts</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Fathers and Families</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Foluke Cultural Arts Center Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Futureland</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">DNA RISING</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Ohio Contemporary Ballet</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Canine Companions for Independence</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Arts Impact Incorporated</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Refresh Collective</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">CityMusic Cleveland</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Scranton Road Ministries Community Development Corporation</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Kent State University Foundation</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Minds Matter of Cleveland</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Rising Well Services Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Kings &amp; Queens of Art</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">American Red Cross, Northeast Ohio Chapter</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Northeast Ohio Medical University Foundation (NEOMED)</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Thea Bowman Center</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Preterm Cleveland Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Adoption Network Cleveland</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Junior Achievement of Greater Cleveland, Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Association of Black Foundation Executives (ABFE)</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Great Lakes Funders Collaborative</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Grantmakers in the Arts</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Community Foundation Opportunity Network</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">PEAK Grantmaking</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Funders for Lesbian and Gay Issues Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Grantmakers in Health</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Talespinner Childrens Theatre Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Scottish-American Cultural Society of Ohio, Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Case Western Reserve University</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">John Carroll University</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Emerald Development and Economic Network Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Citizens Utility Board of Ohio</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">IFF</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Cleveland Classical Guitar Society</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">LAND studio Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Bounce Innovation Hub</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Career Connected Learning Implementation</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Cleveland Museum of Art</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Ohio Excels</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Catholic Charities Corporation</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Enterprise Community Partners Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Cleveland Public Theatre, Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Local Initiatives Support Corporation (LISC)</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Say Yes Cleveland Operations, Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Neighborhood Leadership Institute</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Educational Service Center of Northeast Ohio</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Evergreen Cooperative Corporation</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Cuyahoga County Planning Commission</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Cleveland Print Room Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Dunham Tavern Museum</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Bike Cleveland</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">The Centers for Families and Children</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Greater Cleveland Volunteers</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">City Year, Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Museum of Contemporary Art Cleveland</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">YWCA of Cleveland Ohio</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Open Doors Inc. Project Hope for the Homeless</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Business Volunteers Unlimited</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">German Marshall Fund of the United States</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Lexington-Bell Community Center</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Senior Transportation Connection of Cuyahoga County</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Friends of Breakthrough Schools</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Cuyahoga County Public Library</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Urban League of Cleveland</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Rainey Institute</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Music and Art at Trinity Cathedral, Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Teaching Cleveland</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Northeast Ohio Worker Center</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Jewish Federation of Cleveland</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Family Connections of Northeast Ohio</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Nature Center at Shaker Lakes</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Shaker Heights Youth Center Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Community Partnership on Aging</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Shoes and Clothes for Kids Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Urban Squash Cleveland</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Church of the Covenant</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Smart Development Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Empowering &amp; Strengthening Ohio's People</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Piano Cleveland</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">LegalWorks Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Greater Cleveland Film Commission</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">YMCA of Greater Cleveland</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">CleveLawn</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Heights Arts Collaborative Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Hunger Network of Greater Cleveland</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Cuyahoga County District Board of Health</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Manufacturing Works</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Arab Americans of Cleveland</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Center for Community Solutions</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Encore Employment Enterprise, Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">East End Neighborhood House Association</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Nonprofit Technology Enterprise Network</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Cleveland Freedom Project</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">In Step With Horses</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Artists Archives of the Western Reserve</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Hispanic Business Center</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Fostering Hope</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Friends of Developmental Disabilities</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Thrive for Change</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Cleveland Museum of Natural History</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Neighborhood Family Practice</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Re:Source Cleveland</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">County Action Committee</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Mandel Jewish Community Center of Cleveland</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Julia de Burgos Cultural Arts Center</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">The American Legion Post 7</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">American Legion of Portage Post 496</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Patriot Project</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">MAPS Air Museum</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Presidents Council Foundation, Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Lake Development Authority</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Cleveland Water Alliance</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Greater Cleveland Congregations</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">PolicyBridge</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Esperanza, Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Groundwork Ohio Organization</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Geauga Growth Partnership Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Cleveland Metropolitan Park District</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">West Creek Conservancy</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Cleveland Owns</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Ohio Mayors Alliance Foundation</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">CHN Housing Partners</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Community Housing Solutions</li>
+</ul>          <ul class="flex flex-none motion-reduce:hidden" aria-hidden="true">
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Birthing Beautiful Communities</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Hattie Larlham Foundation, Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Association of African American Cultural Gardens, Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Asian Services in Action (ASIA)</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Cuyahoga Metropolitan Housing Authority</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">NuPoint Community Development Corporation</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Cleveland Mediation Center</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">RePlay for Kids</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Kaboom Studio Orchestra</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Starting Point</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Cleveland Leadership Center</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Youth Opportunities Unlimited</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Economic and Community Development Institute (ECDI)</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Cleveland Chamber Collective</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Courage to Caregivers</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Hope Ignites Northeastern Ohio</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">BorderLight Festival</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Lake Erie Ink- A Writing Space for Youth</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Cleveland Public Library Foundation</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Empower Sports</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Diversity Center of Northeast Ohio Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">DANCECleveland</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Dancing Wheels</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Cleveland Clergy Alliance</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Greater Cleveland Urban Film Foundation</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Breadwinners Academy</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">The Literacy Cooperative</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Child and Family Advocates of Cuyahoga County</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Cleveland Cultural Gardens Federation</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">College Now Greater Cleveland Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Cleveland Institute of Music</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">SPACES</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Lake Geauga Educational Assistance Foundation</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Negro League Baseball Legends Hall of Fame</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Aerozone Alliance</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Family Pride of Northeast Ohio, Inc</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Western Reserve Historical Society</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">FrontLine Service</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Journey Center for Safety and Healing</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Greater Cleveland Neighborhood Centers Association</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">University Hospitals Health System, Inc</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Cleveland Neighborhood Progress</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Rid-All Foundation</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Oberlin College</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Cleveland Chamber Choir</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Literary Cleveland</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Little Lumpys Center for Educational Initiatives</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">MedWish MedWorks</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Cleveland Council on World Affairs</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Cleveland International Film Festival, Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Achievement Centers for Children</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">The Buckeye Flame</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">I Am Boundless</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">NewBridge</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Summer on the Cuyahoga</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Safe Families for Children Alliance</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Ideastream Public Media</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">CollectivExpress Inc</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Food Strong</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Ensemble Theatre</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Graffiti HeArt</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Pregnant with Possibilities Resource Center</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Seeds of Literacy</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Kulture Kids</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Cleveland Urban Minority Alcoholism</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Philanthropy Ohio</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Spread the Love Foundation</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Art of Me Productions</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Leadership Lake County Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Cleveland Center for Missing Abducted and Exploited Children and Adults</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Stella Maris, Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Towards Employment Incorporated</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Trust for Public Land Ohio Office</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Cleveland Votes</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Cleveland-Cuyahoga County Workforce Development Board</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">The May Dugan Center</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Open Doors Academy</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Plexus Education Foundation</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">North Coast Waterfront Development Corporation</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Neighborhood Connections</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Cleveland Metropolitan School District</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">JumpStart, Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">MAGNET</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Team NEO Foundation</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Greater Cleveland Habitat for Humanity</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Greater Ohio Policy Center Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Cleveland State University Foundation</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">MidTown Cleveland</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Collaborate Cleveland</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Ohio School Based Health Care Association, Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Cuyahoga County</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Honesty for Ohio Education</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Ohio Water Partnership</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Community Impact Foundation</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">United Way of Greater Cleveland</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Building Hope In The City</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Brite Energy Innovators</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">East 66Th Street Services Inc</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Famicos Foundation, Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Assembly for the Arts</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Ohio Voice</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Renovare Music Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Trust Drum Circles</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">The Music Settlement</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">City of Cleveland</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">CANDID</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Cleveland Rocks Past Present and Future</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Partnership For A Safer Cleveland</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">East Cleveland Public Library</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">CLB Community Impact Foundation</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Western Reserve Land Conservancy</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Cleveland Public Market Corporation</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">RollinBuckeyez Foundation</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Zygote Press, Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Near West Theatre, Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Saint Martin de Porres High School</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Friendship Circle of Cleveland, Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">B. Riley Sober House</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Cleveland Arts Prize</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Rekindle</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Cleveland Institute of Art</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Signal Ohio</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">The Meeting Place Learning Center Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Center for Arts-Inspired Learning</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Cleveland Hearing and Speech Center</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Produce Perks Midwest Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Lesbian Gay Bisexual Transgender Community Center</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Malachi House, Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Fairfax Renaissance Development Corporation</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">NAMI Greater Cleveland</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Ohio Foundation of Independent Colleges</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">West Side Catholic Center</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Environmental Health Watch, Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">United Way of Lake County, Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">The Movement Project Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Jewish Family Service Association of Cleveland</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Cuyahoga Community College Foundation</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Inlet Dance Theatre</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Beck Center for the Arts</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Fathers and Families</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Foluke Cultural Arts Center Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Futureland</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">DNA RISING</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Ohio Contemporary Ballet</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Canine Companions for Independence</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Arts Impact Incorporated</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Refresh Collective</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">CityMusic Cleveland</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Scranton Road Ministries Community Development Corporation</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Kent State University Foundation</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Minds Matter of Cleveland</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Rising Well Services Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Kings &amp; Queens of Art</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">American Red Cross, Northeast Ohio Chapter</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Northeast Ohio Medical University Foundation (NEOMED)</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Thea Bowman Center</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Preterm Cleveland Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Adoption Network Cleveland</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Junior Achievement of Greater Cleveland, Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Association of Black Foundation Executives (ABFE)</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Great Lakes Funders Collaborative</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Grantmakers in the Arts</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Community Foundation Opportunity Network</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">PEAK Grantmaking</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Funders for Lesbian and Gay Issues Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Grantmakers in Health</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Talespinner Childrens Theatre Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Scottish-American Cultural Society of Ohio, Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Case Western Reserve University</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">John Carroll University</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Emerald Development and Economic Network Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Citizens Utility Board of Ohio</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">IFF</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Cleveland Classical Guitar Society</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">LAND studio Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Bounce Innovation Hub</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Career Connected Learning Implementation</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Cleveland Museum of Art</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Ohio Excels</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Catholic Charities Corporation</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Enterprise Community Partners Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Cleveland Public Theatre, Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Local Initiatives Support Corporation (LISC)</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Say Yes Cleveland Operations, Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Neighborhood Leadership Institute</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Educational Service Center of Northeast Ohio</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Evergreen Cooperative Corporation</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Cuyahoga County Planning Commission</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Cleveland Print Room Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Dunham Tavern Museum</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Bike Cleveland</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">The Centers for Families and Children</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Greater Cleveland Volunteers</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">City Year, Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Museum of Contemporary Art Cleveland</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">YWCA of Cleveland Ohio</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Open Doors Inc. Project Hope for the Homeless</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Business Volunteers Unlimited</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">German Marshall Fund of the United States</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Lexington-Bell Community Center</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Senior Transportation Connection of Cuyahoga County</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Friends of Breakthrough Schools</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Cuyahoga County Public Library</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Urban League of Cleveland</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Rainey Institute</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Music and Art at Trinity Cathedral, Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Teaching Cleveland</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Northeast Ohio Worker Center</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Jewish Federation of Cleveland</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Family Connections of Northeast Ohio</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Nature Center at Shaker Lakes</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Shaker Heights Youth Center Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Community Partnership on Aging</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Shoes and Clothes for Kids Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Urban Squash Cleveland</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Church of the Covenant</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Smart Development Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Empowering &amp; Strengthening Ohio's People</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Piano Cleveland</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">LegalWorks Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Greater Cleveland Film Commission</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">YMCA of Greater Cleveland</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">CleveLawn</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Heights Arts Collaborative Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Hunger Network of Greater Cleveland</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Cuyahoga County District Board of Health</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Manufacturing Works</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Arab Americans of Cleveland</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Center for Community Solutions</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Encore Employment Enterprise, Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">East End Neighborhood House Association</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Nonprofit Technology Enterprise Network</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Cleveland Freedom Project</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">In Step With Horses</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Artists Archives of the Western Reserve</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Hispanic Business Center</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Fostering Hope</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Friends of Developmental Disabilities</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Thrive for Change</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Cleveland Museum of Natural History</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Neighborhood Family Practice</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Re:Source Cleveland</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">County Action Committee</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Mandel Jewish Community Center of Cleveland</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Julia de Burgos Cultural Arts Center</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">The American Legion Post 7</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">American Legion of Portage Post 496</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Patriot Project</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">MAPS Air Museum</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Presidents Council Foundation, Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Lake Development Authority</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Cleveland Water Alliance</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Greater Cleveland Congregations</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">PolicyBridge</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Esperanza, Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Groundwork Ohio Organization</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Geauga Growth Partnership Inc.</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Cleveland Metropolitan Park District</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">West Creek Conservancy</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Cleveland Owns</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Ohio Mayors Alliance Foundation</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">CHN Housing Partners</li>
+              <li class="ticker__name whitespace-nowrap px-6 py-4 text-sm">Community Housing Solutions</li>
+</ul>      </div>
+    </div>
+
+    <div class="ticker__control flex flex-none items-center" data-ticker-target="controls">
+        <button type="button" class="btn btn--ghost btn--icon" data-ticker-target="button" data-action="ticker#toggle" aria-label="Pause scrolling grants">
+        <span data-ticker-target="pauseIcon">    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+    <path d="M8 5v14"></path><path d="M16 5v14"></path>
+</svg>
+</span>
+        <span hidden="" data-ticker-target="playIcon">    <svg class="icon" viewBox="0 0 24 24" fill="currentColor" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+    <path d="M6 4.5v15a.5.5 0 0 0 .76.43l12.5-7.5a.5.5 0 0 0 0-.86L6.76 4.07A.5.5 0 0 0 6 4.5z"></path>
+</svg>
+</span>
+</button>
+    </div>
+</section>
+
+<section class="section section--bordered" aria-labelledby="impact-heading" hidden="hidden">
+  <h2 id="impact-heading" class="visually-hidden">Cleveland Foundation impact</h2>
+  <div class="wrap wrap--wide cols cols--3 gap-8">
+      <div class="stat">
+    <span class="stat__number" data-controller="count-up" data-count-up-target-value="3.1" data-count-up-prefix-value="$" data-count-up-suffix-value="B" data-count-up-decimals-value="1">$0.0B</span>
+  <span class="stat__label">Granted since 1914</span>
+</div>
+      <div class="stat">
+    <span class="stat__number" data-controller="count-up" data-count-up-target-value="2800" data-count-up-prefix-value="" data-count-up-suffix-value="+" data-count-up-decimals-value="0">0+</span>
+  <span class="stat__label">Nonprofits supported</span>
+</div>
+      <div class="stat">
+    <span class="stat__number" data-controller="count-up" data-count-up-target-value="160" data-count-up-prefix-value="$" data-count-up-suffix-value="M" data-count-up-decimals-value="0">$0M</span>
+  <span class="stat__label">Granted last year</span>
+</div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap wrap--wide">
+    
+  <div class="cols items-start gap-8 lg:grid-cols-2 lg:gap-16">
+    <div class="text-center lg:text-left">
+      <p class="eyebrow">Who are you?</p>
+      <h2 id="why-quiz-heading" class="mx-auto max-w-2xl text-balance lg:mx-0 lg:max-w-none">However you show up for Cleveland, there's a place for you</h2>
+      <p class="lede mx-auto max-w-2xl text-balance lg:mx-0 lg:max-w-xl lg:text-wrap">We all play a role in shaping what Cleveland will be for the next generation. Tell us how you show up.</p>
+
+      <div class="media mt-8 hidden rounded-lg lg:block">
+        <img alt="" loading="lazy" width="900" height="600" src="assets/site/img/who.jpg">
       </div>
     </div>
-  </div>
-</section>
 
-<!-- ============ NEIGHBORS HELPING NEIGHBORS ============ -->
-<section class="section section--lg section--dark v1-neighbors" aria-labelledby="neighbors-heading" data-film>
-  <video class="v1-neighbors__video" data-src="assets/video/campaign.mp4" poster="assets/site/img/neighbors.jpg" muted loop playsinline preload="none" aria-label="Cleveland Foundation campaign film"></video>
-  <div class="v1-neighbors__shade" aria-hidden="true"></div>
-  <div class="v1-neighbors__controls">
-    <button type="button" class="btn btn--overlay btn--icon" data-film-play aria-label="Pause video"></button>
-    <button type="button" class="btn btn--overlay btn--icon" data-film-sound aria-label="Turn sound on"></button>
-  </div>
-  <div class="wrap wrap--narrow">
-    <header class="section__head">
-      <p class="eyebrow">A Community Trust, Powered by the People</p>
-      <h2 id="neighbors-heading">Neighbors helping neighbors</h2>
+    <div class="mx-auto w-full max-w-xl lg:max-w-none">
+      <section class="card">
+    <header class="card__header">
+      
+      <div class="card__top">
+        <h3 class="card__title">Which sounds most like you?</h3>
+        
+      </div>
     </header>
-    <p class="lede lede--lg mb-0 text-center">Every dollar routed through the Cleveland Foundation stays with the neighbors and the nonprofit and social service organizations that make Northeast Ohio a great home for everyone.</p>
-  </div>
-</section>
+  <div class="card__body">
+    
+        <div class="grid gap-3">
+            <details class="expander" name="why-persona">
+  <summary class="expander__summary">
+    <span class="expander__text">
+      <span class="expander__title">Community Member</span>
+      <span class="expander__description">You live, work or volunteer in Greater Cleveland and want to continue to make a difference.</span>
+    </span>
+  </summary>
+  <div class="expander__body">
+    
+              <ul class="m-0 grid list-none gap-2 p-0 text-sm">
+                  <li class="flex gap-2">
+                    <span class="mt-1 shrink-0">    <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+    <path d="M20 6 9 17l-5-5"></path>
+</svg>
+</span>
+                    <span><strong>Impact map:</strong> See a map of all the places driving impact across Cleveland</span>
+                  </li>
+                  <li class="flex gap-2">
+                    <span class="mt-1 shrink-0">    <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+    <path d="M20 6 9 17l-5-5"></path>
+</svg>
+</span>
+                    <span><strong>Impact calculator:</strong> See how your gift can make a difference over time</span>
+                  </li>
+                  <li class="flex gap-2">
+                    <span class="mt-1 shrink-0">    <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+    <path d="M20 6 9 17l-5-5"></path>
+</svg>
+</span>
+                    <span><strong>Stories:</strong> Content personalized to your interests</span>
+                  </li>
+              </ul>
 
-<!-- ============ HOW A COMMUNITY FOUNDATION WORKS (vertical scroll story) ============ -->
+                <form class="mt-4 flex justify-end" action="#register" data-proto="persona">
+                  <input type="hidden" name="persona" value="community_member">
+                    <button type="submit" class="btn btn--primary btn--md">Register</button>
+
+</form>
+  </div>
+</details>            <details class="expander" name="why-persona">
+  <summary class="expander__summary">
+    <span class="expander__text">
+      <span class="expander__title">Nonprofit</span>
+      <span class="expander__description">You're a nonprofit or community group serving Greater Cleveland.</span>
+    </span>
+  </summary>
+  <div class="expander__body">
+    
+              <ul class="m-0 grid list-none gap-2 p-0 text-sm">
+                  <li class="flex gap-2">
+                    <span class="mt-1 shrink-0">    <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+    <path d="M20 6 9 17l-5-5"></path>
+</svg>
+</span>
+                    <span><strong>Impact map:</strong> See a map of all the places driving impact across Cleveland</span>
+                  </li>
+                  <li class="flex gap-2">
+                    <span class="mt-1 shrink-0">    <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+    <path d="M20 6 9 17l-5-5"></path>
+</svg>
+</span>
+                    <span><strong>Stories:</strong> Content personalized to your interests</span>
+                  </li>
+                  <li class="flex gap-2">
+                    <span class="mt-1 shrink-0">    <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+    <path d="M20 6 9 17l-5-5"></path>
+</svg>
+</span>
+                    <span><strong>Links:</strong> To both the Grantee Portal and Your Organizational Fund</span>
+                  </li>
+              </ul>
+
+                <form class="mt-4 flex justify-end" action="#register" data-proto="persona">
+                  <input type="hidden" name="persona" value="grantee">
+                    <button type="submit" class="btn btn--primary btn--md">Register</button>
+
+</form>
+  </div>
+</details>            <details class="expander" name="why-persona">
+  <summary class="expander__summary">
+    <span class="expander__text">
+      <span class="expander__title">Professional Advisor</span>
+      <span class="expander__description">You help clients manage and plan their financial and philanthropic goals.</span>
+    </span>
+  </summary>
+  <div class="expander__body">
+    
+              <ul class="m-0 grid list-none gap-2 p-0 text-sm">
+                  <li class="flex gap-2">
+                    <span class="mt-1 shrink-0">    <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+    <path d="M20 6 9 17l-5-5"></path>
+</svg>
+</span>
+                    <span><strong>Personal contact:</strong> A direct line for advisors</span>
+                  </li>
+                  <li class="flex gap-2">
+                    <span class="mt-1 shrink-0">    <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+    <path d="M20 6 9 17l-5-5"></path>
+</svg>
+</span>
+                    <span><strong>Advisor FAQ:</strong> Have your common questions answered</span>
+                  </li>
+                  <li class="flex gap-2">
+                    <span class="mt-1 shrink-0">    <svg class="icon icon--sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+    <path d="M20 6 9 17l-5-5"></path>
+</svg>
+</span>
+                    <span><strong>Open a fund:</strong> Start a new fund on your client's behalf</span>
+                  </li>
+              </ul>
+
+                <form class="mt-4 flex justify-end" action="#register" data-proto="persona">
+                  <input type="hidden" name="persona" value="professional_advisor">
+                    <button type="submit" class="btn btn--primary btn--md">Register</button>
+
+</form>
+  </div>
+</details>        </div>
+
+  </div>
+</section>    </div>
+  </div>
+
+</div></section>
+
+<section class="section section--muted" aria-labelledby="why-heading">
+  <div class="wrap wrap--wide">
+      <header class="section__head">
+        <p class="eyebrow">Why register</p>
+        <h2 id="why-heading">Become part of the story by joining the community</h2>
+      </header>
+    
+
+  <div class="cols cols--3">
+      <article class="card card--hued hue-orange">
+  <div class="media">
+    <img alt="" loading="lazy" width="900" height="619" src="assets/site/img/mcc-first-look.jpg">
+  </div>
+  <div class="card__body">
+    
+    <h3 class="card__title mb-2">
+      Education Resources
+</h3>    <p class="card__text">To grow your knowledge around local impact.</p>
+    
+    
+  </div>
+</article>
+      <article class="card card--hued hue-aqua">
+  <div class="media">
+    <img alt="" loading="lazy" width="900" height="619" src="assets/site/img/speech.jpg">
+  </div>
+  <div class="card__body">
+    
+    <h3 class="card__title mb-2">
+      Local Stories
+</h3>    <p class="card__text">Personalized local content and stories.</p>
+    
+    
+  </div>
+</article>
+      <article class="card card--hued hue-red">
+  <div class="media">
+    <img alt="" loading="lazy" width="900" height="619" src="assets/site/img/giving-impact.jpg">
+  </div>
+  <div class="card__body">
+    
+    <h3 class="card__title mb-2">
+      Giving Impact
+</h3>    <p class="card__text">Access to tools that show you how your gifts make a difference.</p>
+    
+    
+  </div>
+</article>
+  </div>
+
+    <div class="flex justify-center mt-10">
+        <a class="btn btn--primary btn--lg" href="#register" data-proto="register">Register</a>
+
+    </div>
+
+</div></section>
+<section class="section section--lg section--shapes" aria-labelledby="neighbors-heading">
+    <div class="section__shapes" aria-hidden="true">
+        <div class="section__shapes-cluster"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+        <div class="section__shapes-cluster"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+    </div>
+  <div class="wrap wrap--narrow">
+      <header class="section__head">
+        <p class="eyebrow">A Community Trust, Powered by the People</p>
+        <h2 id="neighbors-heading">Neighbors helping neighbors</h2>
+      </header>
+    
+  <p class="lede lede--lg mb-0 text-center">
+    The Cleveland Foundation ensures every gift stays with the neighbors and the nonprofit organizations that impact Greater Cleveland for good.
+  </p>
+
+</div></section>
 <section class="section section--muted section--bordered" aria-labelledby="how-heading">
   <div class="wrap wrap--wide">
-    <header class="section__head">
-      <p class="eyebrow">How a community foundation works</p>
-      <h2 id="how-heading">Three steps, one shared endowment</h2>
-    </header>
-    <div class="story" id="v1Story">
-      <ol class="story__chapters" role="list">
-        <li class="story__chapter hue-aqua">
-          <div class="story__node"><span class="icon-tile icon-tile--aqua"><svg class="icon icon--lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7z"/></svg></span></div>
-          <div class="story__text">
-            <p class="eyebrow">Step 1</p>
-            <h3>Donors give</h3>
-            <p class="lede lede--lg mb-0">Individuals, families, and businesses contribute to a pooled, permanent endowment.</p>
-          </div>
-          <div class="story__figure"><div class="media media--wide"><img alt="" loading="lazy" width="900" height="619" src="assets/site/img/step-give.jpg"></div></div>
-        </li>
-        <li class="story__chapter hue-red">
-          <div class="story__node"><span class="icon-tile icon-tile--red"><svg class="icon icon--lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 7l-8.5 8.5-5-5L2 17"/><path d="M16 7h6v6"/></svg></span></div>
-          <div class="story__text">
-            <p class="eyebrow">Step 2</p>
-            <h3>We invest and grow</h3>
-            <p class="lede lede--lg mb-0">Funds are professionally invested and sustained for generations, not just this year.</p>
-          </div>
-          <div class="story__figure"><div class="media media--wide"><img alt="" loading="lazy" width="900" height="619" src="assets/site/img/step-grow.jpg"></div></div>
-        </li>
-        <li class="story__chapter hue-pink">
-          <div class="story__node"><span class="icon-tile icon-tile--pink"><svg class="icon icon--lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18z"/><path d="M2 22h20"/><path d="M10 6h4"/><path d="M10 10h4"/><path d="M10 14h4"/></svg></span></div>
-          <div class="story__text">
-            <p class="eyebrow">Step 3</p>
-            <h3>Grants go out</h3>
-            <p class="lede lede--lg mb-0">The foundation grants to nonprofits and community projects across Greater Cleveland every year.</p>
-          </div>
-          <div class="story__figure"><div class="media media--wide"><img alt="" loading="lazy" width="900" height="619" src="assets/site/img/step-grants.jpg"></div></div>
-        </li>
-      </ol>
-    </div>
-  </div>
-</section>
+      <header class="section__head">
+        <p class="eyebrow">How a community foundation works</p>
+        <h2 id="how-heading">Three steps, one shared endowment</h2>
+      </header>
+    
+  <div class="story is-ready" data-controller="story">
+  <ol class="story__chapters" role="list">
+      <li class="story__chapter hue-aqua is-visible" data-story-target="chapter" style="--line-start: 48px; --line-end: 0px; --fill: 0.000;">
+        <div class="story__node" data-story-target="node">
+            <span class="icon-tile icon-tile--aqua">  <svg class="icon icon--lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+    <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7z"></path>
+</svg></span>
 
-<!-- ============ CLOSING CTA ============ -->
-<section class="section section--dark" aria-labelledby="closing-heading">
-  <div class="wrap">
-    <header class="section__head"><h2 id="closing-heading">Ready to be part of it?</h2></header>
-    <div class="flex flex-wrap justify-center gap-3">
-      <button type="button" class="btn btn--accent btn--lg" onclick="openPopup('register')">Register</button>
-      <button type="button" class="btn btn--inverse btn--lg" onclick="openPopup('give')">Donate</button>
-    </div>
-  </div>
-</section>
+</div>
+        <div class="story__text">
+          <p class="eyebrow">Step 1</p>
+          <h3>Donors give</h3>
+          <p class="lede lede--lg mb-0">Individuals, families and businesses all contribute to a pooled, permanent endowment.</p>
+        </div>
 
-<aside class="sticky-cta on-dark fixed inset-x-0 bottom-0 z-20 flex items-center justify-between gap-3 px-4 md:hidden" aria-label="Join the community">
+        <div class="story__figure">
+          <div class="media media--wide">
+            <img alt="" loading="lazy" width="900" height="619" src="assets/site/img/step-give-grantee-session.jpg">
+          </div>
+        </div>
+</li>      <li class="story__chapter hue-red is-visible" data-story-target="chapter" style="--line-start: 0px; --line-end: 0px; --fill: 0.000;">
+        <div class="story__node" data-story-target="node">
+            <span class="icon-tile icon-tile--red">  <svg class="icon icon--lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+    <path d="M22 7l-8.5 8.5-5-5L2 17"></path><path d="M16 7h6v6"></path>
+</svg></span>
+
+</div>
+        <div class="story__text">
+          <p class="eyebrow">Step 2</p>
+          <h3>We invest and grow</h3>
+          <p class="lede lede--lg mb-0">Funds are professionally and locally invested to sustain and grow giving for generations, not just this year.</p>
+        </div>
+
+        <div class="story__figure">
+          <div class="media media--wide">
+            <img alt="" loading="lazy" width="900" height="619" src="assets/site/img/step-grow.jpg">
+          </div>
+        </div>
+</li>      <li class="story__chapter hue-pink is-visible" data-story-target="chapter" style="--line-start: 0px; --line-end: 390.1499938964844px; --fill: 0.000;">
+        <div class="story__node" data-story-target="node">
+            <span class="icon-tile icon-tile--pink">  <svg class="icon icon--lg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+    <path d="M6 22V4a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v18z"></path><path d="M2 22h20"></path><path d="M10 6h4"></path><path d="M10 10h4"></path><path d="M10 14h4"></path>
+</svg></span>
+
+</div>
+        <div class="story__text">
+          <p class="eyebrow">Step 3</p>
+          <h3>Grants are awarded</h3>
+          <p class="lede lede--lg mb-0">The foundation grants to nonprofits and community projects across Greater Cleveland every year.</p>
+        </div>
+
+        <div class="story__figure">
+          <div class="media media--wide media--focus-bottom">
+            <img alt="" loading="lazy" width="900" height="619" src="assets/site/img/step-grants-grantee-celebration.jpg">
+          </div>
+        </div>
+</li></ol></div>
+
+</div></section>
+
+<section class="section">
+  <div class="wrap wrap--wide">
+    
+  <div class="cols cols--2-3 items-start gap-8 lg:grid-cols-2 lg:gap-16" id="faq">
+    <div class="text-center md:text-left">
+      <p class="eyebrow">Questions, answered</p>
+      <h2 id="faq-heading">Frequently asked questions</h2>
+      <p class="lede">Everything you need to know about giving to, and through, the Cleveland Foundation.</p>
+      <p class="mb-0">Still have a question? Contact our Philanthropy Team at <a href="tel:+18775545054">(877) 554-5054</a>.</p>
+    </div>
+
+    <div>
+        <details class="faq" name="landing-faq">
+  <summary>What is the Cleveland Foundation?</summary>
+  
+          <p class="mb-0">The Cleveland Foundation is the world's first community foundation and one of the largest today. It was established in 1914 and is the community's trust: a collective savings account dedicated to making the lives of Greater Clevelanders better, now and for generations to come. It serves Cuyahoga, Geauga and Lake counties.</p>
+
+</details>        <details class="faq" name="landing-faq">
+  <summary>What do I receive when I register?</summary>
+  
+          <p class="mb-0">Registering connects you with other engaged neighbors. You get local stories personalized to your interests and tools that show how your gifts make a difference. You can register as a community member, a grantee or a professional advisor.</p>
+
+</details>        <details class="faq" name="landing-faq">
+  <summary>What is a donor advised fund?</summary>
+  
+          <p class="mb-0">A donor advised fund lets you recommend grants to the causes and organizations you care about most, with guidance from Cleveland Foundation staff. The minimum to start a fund is $10,000. You can contribute cash, publicly traded stocks or other assets, and you may receive an income tax charitable deduction for the full amount of your gift in the year you give, subject to limits. The minimum grant you can recommend is $250 per public charity.</p>
+
+</details>        <details class="faq" name="landing-faq">
+  <summary>How do I make a gift?</summary>
+  
+          <p class="mb-0">You can make a gift online: choose Give, tell us a little about yourself, then pick one-time or recurring and an amount. Recurring gifts can repeat monthly, quarterly or annually. You pay securely through Stripe, so your card details go straight to Stripe and never touch our servers. Online gifts are limited to $9,999. For a larger gift, mail a check to Cleveland Foundation, P.O. Box #77051, Cleveland, OH 44194-0015, or contact our Philanthropy Team at (877) 554-5054.</p>
+
+</details>        <details class="faq" name="landing-faq">
+  <summary>Will I get a receipt, and is my gift tax deductible?</summary>
+  
+          <p class="mb-0">Yes, we email you a receipt after your gift, and when you sign in you can see your giving history and tax receipts. Gifts to the Cleveland Foundation may qualify for an income tax charitable deduction, subject to the usual limits. Please check with your tax advisor.</p>
+
+</details>        <details class="faq" name="landing-faq">
+  <summary>Can I change a recurring gift?</summary>
+  
+          <p class="mb-0">Yes. Sign in, open Settings and choose Manage payments to manage your recurring gifts on Stripe's secure page. If you need a hand, the Foundation's team can help.</p>
+
+</details>    </div>
+  </div>
+
+</div></section>
+
+
+  <aside class="sticky-cta on-dark fixed inset-x-0 bottom-0 z-20 flex items-center justify-between gap-3 px-4 md:hidden" aria-label="Join the community">
   <p class="display m-0 font-bold leading-tight text-white">Join the community</p>
-  <button type="button" class="btn btn--accent btn--md" onclick="openPopup('register')">Register</button>
+    <a class="btn btn--accent btn--md" href="#register" data-proto="register">Register</a>
+
 </aside>
-</main>
 
-<footer class="site-footer on-dark">
-  <div class="wrap wrap--wide flex flex-wrap items-center justify-between gap-6">
-    <img alt="Cleveland Foundation" width="176" height="56" src="assets/site/img/logo-white.svg">
-    <a class="nav-link" target="_blank" rel="noopener noreferrer" href="https://www.clevelandfoundation.org/">Go to clevelandfoundation.org <span aria-hidden="true">→</span><span class="visually-hidden">(opens in a new tab)</span></a>
-  </div>
-  <div class="wrap wrap--wide site-footer__bottom mt-8 pt-4 text-center text-xs"><small>© 2026 The Cleveland Foundation. All rights reserved. Prototype: all names, funds and figures are illustrative.</small></div>
-</footer>
+      </main>
 
-<!-- ============ WINDOWS (registration, log in, give) — prototype landing.js ============ -->
+      <footer class="site-footer on-dark">
+  <div class="wrap wrap--wide flex flex-col items-center gap-6 text-center md:flex-row md:items-center md:justify-between md:text-left">
+    <div class="flex flex-col items-center gap-4 md:items-start">
+      <img alt="Cleveland Foundation" width="176" height="56" src="assets/site/img/logo-white.svg">
+
+      <a class="nav-link" target="_blank" rel="noopener noreferrer" href="https://www.clevelandfoundation.org/">
+        Go to clevelandfoundation.org <span aria-hidden="true">→</span>
+        <span class="visually-hidden">(opens in a new tab)</span>
+</a></div>
+      <div class="md:text-right">    <h2 id="closing-heading" class="h3">Ready to be part of it?</h2>
+    <div class="mt-4 flex flex-wrap justify-center gap-3 md:justify-end">
+        <a class="btn btn--accent btn--lg" href="#register" data-proto="register">Register</a>
+
+        <a class="btn btn--inverse btn--lg" href="#give" data-proto="give">Donate</a>
+
+    </div>
+</div>
+</div>
+  <div class="wrap wrap--wide site-footer__bottom mt-8 pt-4 flex flex-wrap items-center justify-center gap-y-2 text-xs">
+    <span>© 2026 The Cleveland Foundation. All rights reserved.</span>
+    <span class="px-3" aria-hidden="true">|</span>
+    <a class="nav-link nav-link--underlined" href="https://tcfgivingplatform.org/privacy-policy" target="_blank" rel="noopener noreferrer">Privacy Policy</a>
+</div></footer>
+
+  
+
+
+<!-- ============ PROTOTYPE: registration, log-in and give windows (assets/landing/landing.js) ============ -->
 <div class="pop-scrim" id="popScrim" onclick="if(event.target===this)closePopup()">
   <div class="pop" role="dialog" aria-modal="true" aria-labelledby="popTitle">
     <div class="pop-head">
@@ -205,9 +1043,7 @@
   </div>
 </div>
 <div class="toast" id="toast" role="status"></div>
-
-<script src="assets/landing/landing.js?v=552d6f3a"></script>
+<script src="assets/landing/landing.js?v=acbd86dc"></script>
 <script src="assets/landing/tracks.js?v=6f989fd2"></script>
-<script src="assets/site/site.js?v=23e7e85e"></script>
-</body>
-</html>
+<script src="assets/site/landing-live.js?v=eafb8a52"></script>
+</body></html>
